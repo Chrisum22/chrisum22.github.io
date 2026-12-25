@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Christina Le</title>
+<meta name="description" content="Projects by Christina Le: software, full-stack and embedded work, on a timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="projects.css">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="spark" viewBox="0 0 40 40"><path d="M20 0c1.5 13 6 18.500 20 20-14 1.500-18.500 7-20 20-1.500-13-6-18.500-20-20C14 18.500 18.500 13 20 0z"/></symbol>
+</svg>
+
+<header class="site">
+  <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#spark"/></svg>Christina Le</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="experience.html">Experience</a>
+    <a href="#contact">Contacts</a>
+  </nav>
+</header>
+
+<main class="projects-page">
+<div class="bar">
+<h1>My <em>projects</em></h1>
+<nav class="timeline" aria-label="Project timeline"><ol></ol></nav>
+</div>
+<div class="list">
+<!-- To add a project, copy one whole article, give it a new id, and change data-date and data-name. The timeline updates itself.
+     To add a photo, replace a "slot" div with <img src="images/your-photo.jpg" alt="What it shows">
+     For a slideshow, put several images in <div class="slides" data-label="What they show"> like SignalSpeak. -->
+<article class="project" id="signalspeak" data-date="Nov 2026" data-name="SignalSpeak">
+  <div class="photos">
+    <figure class="print"><span class="tape"></span>
+      <div class="slides" data-label="SignalSpeak screenshots">
+        <img src="images/signalspeak-account.png" alt="SignalSpeak patient account page that says Hello, John, with account details and care circle">
+        <img src="images/signalspeak-signin.png" alt="SignalSpeak sign-in page that says Welcome back, beside the control toolbar">
+        <img src="images/signalspeak-activity.png" alt="SignalSpeak activity log with a heatmap of where the patient looks">
+      </div>
+    </figure>
+    <figure class="print small"><img src="images/qec-team.jpg" alt="Christina Le and two teammates holding their first place certificates at the Queen’s Engineering Competition"></figure>
+  </div>
+  <div class="story">
+    <p class="date">Nov 2026</p>
+    <h2>SignalSpeak</h2>
+    <p class="tagline">Hands-free computer control for people with ALS</p>
+    <p class="award"><svg aria-hidden="true"><use href="#spark"/></svg>1st place, Queen’s Engineering Competition</p>
+    <p>SignalSpeak uses a camera to track facial landmarks, gaze and gestures in real time, so someone can use a computer without their hands. Gaze calibration is personalized to each user.</p>
+    <p>It connects to caregiver software for changing accessibility settings remotely, viewing activity data and managing who can access each device. All three platforms were built and integrated in 8 hours.</p>
+    <p class="made"><strong>Software developer</strong><br>Python, OpenCV, MediaPipe</p>
+  </div>
+</article>
+<article class="project" id="icons" data-date="Jan 2026" data-name="iCons">
+  <div class="photos">
+    <figure class="print"><span class="tape"></span><div class="slot">Main photo</div></figure>
+    <figure class="print small"><div class="slot">Second photo</div></figure>
+  </div>
+  <div class="story">
+    <p class="date">Jan – Apr 2026</p>
+    <h2>iCons</h2>
+    <p class="tagline">A full-stack inventory automation platform</p>
+    <p>I led the development of a platform that brings inventory into one place and automates the work around it.</p>
+    <p>It has an interactive dashboard with live stock levels and inventory metrics, backed by a relational SQL database that tracks and updates records in real time.</p>
+    <p class="made"><strong>Full-stack developer and team lead</strong><br>HTML, CSS, JavaScript, Python, SQL</p>
+  </div>
+</article>
+<article class="project" id="water-filtration" data-date="Sept 2025" data-name="Water filtration system">
+  <div class="photos">
+    <figure class="print"><span class="tape"></span><div class="slot">Main photo</div></figure>
+    <figure class="print small"><div class="slot">Second photo</div></figure>
+  </div>
+  <div class="story">
+    <p class="date">Sept – Dec 2025</p>
+    <h2>Water filtration system</h2>
+    <p class="tagline">A working prototype that filters water in under 2 minutes</p>
+    <p>I led the team that built this prototype from 3D-printed parts designed in Fusion, connected through an Arduino and breadboard. C code controls the timing of each component.</p>
+    <p>I ran meetings and reports with our project manager, and helped with the code, the 3D models and final assembly. It met the 2-minute requirement and earned praise from the evaluators.</p>
+    <p class="made"><strong>Team lead</strong><br>C, Arduino, Fusion, 3D printing</p>
+  </div>
+</article>
+<article class="project" id="elevator" data-date="Jan 2025" data-name="Elevator prototype">
+  <div class="photos">
+    <figure class="print"><span class="tape"></span><div class="slot">Main photo</div></figure>
+    <figure class="print small"><div class="slot">Second photo</div></figure>
+  </div>
+  <div class="story">
+    <p class="date">Jan – Apr 2025</p>
+    <h2>Elevator prototype</h2>
+    <p class="tagline">A working 3D-printed elevator run by an Arduino</p>
+    <p>I wrote the embedded C software that reads inputs in real time and runs the elevator automatically.</p>
+    <p>A queue-based scheduling algorithm handles requests from several floors in order. I tested and debugged it on the 3D-printed prototype.</p>
+    <p class="made"><strong>Embedded software developer</strong><br>C, Arduino, 3D printing</p>
+  </div>
+</article>
+<!-- Fifth project, hidden until it is filled in:
+<article class="project" id="project-5" data-date="[Date]" data-name="[Next project]">
+  <div class="photos">
+    <figure class="print"><span class="tape"></span><div class="slot">Main photo</div></figure>
+    <figure class="print small"><div class="slot">Second photo</div></figure>
+  </div>
+  <div class="story">
+    <p class="date">[Date]</p>
+    <h2>[Next project]</h2>
+    <p class="tagline">[One line on what it is]</p>
+    <p>[What it does and why you made it.]</p>
+    <p>[What you did yourself and how it turned out.]</p>
+    <p class="made"><strong>[Your role]</strong><br>[Tools you used]</p>
+  </div>
+</article>
+-->
+</div>
+</main>
+
+<dialog class="viewer photo-viewer" aria-label="Photo">
+  <button type="button">Close</button>
+  <img src="" alt="">
+</dialog>
+
+<footer>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C180 0 330 10 520 52s330 50 520 6 290-50 400-14v77H0z"/></svg>
+  <div class="contact" id="contact">
+    <h2>Let’s <em>talk</em></h2>
+    <div class="buttons">
+      <a class="button sky" href="mailto:tristyle227@gmail.com">Email me</a>
+      <a class="button outline" href="https://www.linkedin.com/in/christina-le-431aa1357/">LinkedIn</a>
+      <!-- When GitHub is ready: <a class="button outline" href="https://github.com/Chrisum22">GitHub</a> -->
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
